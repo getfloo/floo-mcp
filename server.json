@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Build and run production web apps with your agent: hosting, Postgres, auth, jobs and storage.",
+  "name": "io.github.getfloo/floo",
+  "remotes": [
+    {
+      "headers": [
+        {
+          "description": "floo API key (FLOO_KEY). Optional: omit the header to use OAuth.",
+          "isRequired": false,
+          "isSecret": true,
+          "name": "Authorization",
+          "value": "Bearer {floo_api_key}",
+          "variables": {
+            "floo_api_key": {
+              "description": "floo API key (FLOO_KEY)",
+              "isRequired": false,
+              "isSecret": true
+            }
+          }
+        }
+      ],
+      "type": "streamable-http",
+      "url": "https://api.getfloo.com/mcp"
+    }
+  ],
+  "title": "floo",
+  "version": "1.0.0",
+  "websiteUrl": "https://getfloo.com/docs/guides/mcp"
+}
